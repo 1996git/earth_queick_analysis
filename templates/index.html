@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% block title %}Home - Earth ML System{% endblock %}
+{% block content %}
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Earth ML System</h1>
+    <div>
+      <form method="post" action="/upload" enctype="multipart/form-data" class="d-flex">
+        <input type="file" name="file" class="form-control form-control-sm" />
+        <button class="btn btn-sm btn-success ms-2" type="submit">アップロード</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">時系列予測 (Prophet + XGBoost)</h5>
+          <p class="card-text">日次の平均マグニチュードを予測します。</p>
+          <a class="btn btn-primary" href="/forecast">実行ページへ</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">クラスタリング (PCA + 階層)</h5>
+          <p class="card-text">PCA と階層クラスタリングで構造を可視化します。</p>
+          <a class="btn btn-primary" href="/clustering">実行ページへ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-12">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">回帰 (LightGBM)</h5>
+          <p class="card-text">マグニチュード等の数値予測を行います。</p>
+          <a class="btn btn-primary" href="/regression">実行ページへ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-note">アップロード済みファイル: {% if uploads %}{{ uploads|join(', ') }}{% else %}なし{% endif %}</div>
+{% endblock %}

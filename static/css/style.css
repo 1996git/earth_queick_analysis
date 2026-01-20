@@ -1,0 +1,6 @@
+body { background: #f7f9fc; }
+h1 { margin-bottom: 1rem; }
+.preview-table { max-height: 220px; overflow: auto; }
+.spinner-overlay { display: none; position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: rgba(255,255,255,0.7); align-items: center; justify-content: center; z-index: 1050; }
+.spinner-overlay.show { display: flex; }
+.footer-note { margin-top: 2rem; color: #666; font-size: 0.9rem; }

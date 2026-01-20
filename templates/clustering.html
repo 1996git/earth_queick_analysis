@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% block title %}Clustering{% endblock %}
+{% block content %}
+  <h1>PCA + 階層クラスタリング</h1>
+  <div class="row">
+    <div class="col-md-5">
+      <form method="post" class="mb-3">
+        <div class="mb-2">
+          <label class="form-label">データファイル</label>
+          <select name="datafile" class="form-select">
+            <option value="">（デフォルト: earthquake_data.csv）</option>
+            {% for f in uploads %}
+              <option value="{{ f }}" {% if selected==f %}selected{% endif %}>{{ f }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit">クラスタリング実行</button>
+      </form>
+
+      <form method="post" action="/upload" enctype="multipart/form-data" class="mb-3">
+        <div class="mb-2">
+          <label class="form-label">新しいCSVをアップロード</label>
+          <input type="file" name="file" class="form-control" />
+        </div>
+        <button class="btn btn-success" type="submit">アップロード</button>
+      </form>
+
+      <div id="file-preview" class="preview-table"></div>
+    </div>
+
+    <div class="col-md-7">
+      {% if scatter and dendro %}
+        <h4>結果</h4>
+        <div class="mb-3"><img class="img-fluid" src="/plots/{{ scatter }}" alt="scatter"></div>
+        <div><img class="img-fluid" src="/plots/{{ dendro }}" alt="dendrogram"></div>
+      {% else %}
+        <p class="text-muted">クラスタリングを実行するとここに図が表示されます。</p>
+      {% endif %}
+    </div>
+  </div>
+
+  <div id="spinner-overlay" class="spinner-overlay">
+    <div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading...</span></div>
+  </div>
+
+  {% if result_preview %}
+    <h5 class="mt-3">データプレビュー</h5>
+    <div>{{ result_preview|safe }}</div>
+  {% endif %}
+
+{% endblock %}

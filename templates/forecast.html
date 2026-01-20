@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% block title %}Forecast{% endblock %}
+{% block content %}
+  <h1>時系列予測 (Prophet + XGBoost)</h1>
+
+  <div class="row">
+    <div class="col-md-6">
+      <form method="post" class="mb-3">
+        <div class="mb-2">
+          <label class="form-label">データファイル</label>
+          <select name="datafile" class="form-select">
+            <option value="">（デフォルト: earthquake_data.csv）</option>
+            {% for f in uploads %}
+              <option value="{{ f }}" {% if selected==f %}selected{% endif %}>{{ f }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="mb-2">
+          <label class="form-label">予測日数 (days)</label>
+          <input type="number" name="horizon" value="7" class="form-control" />
+          <div class="form-text text-muted">注: 日次集計では2日以上のデータが必要です。データが足りない場合は時間単位にフォールバックします。サーバ上の最大予測日数は <strong>1095 日</strong> です。90日以上の指定は処理に時間がかかるため、確認が入ります。</div>
+        </div>
+        <button class="btn btn-primary" type="submit">予測実行</button>
+      </form>
+
+      <form method="post" action="/upload" enctype="multipart/form-data" class="mb-3">
+        <div class="mb-2">
+          <label class="form-label">新しいCSVをアップロード</label>
+          <input type="file" name="file" class="form-control" />
+        </div>
+        <button class="btn btn-success" type="submit">アップロード</button>
+      </form>
+
+      <div id="file-preview" class="preview-table"></div>
+    </div>
+
+    <div class="col-md-6">
+      <div id="result-area">
+        {% if plot_path %}
+          <h4>結果 (horizon={{ horizon }})</h4>
+          <p class="mb-1">集計: <strong>{% if agg_freq=='D' %}日次{% else %}時間次{% endif %}</strong></p>
+          <img class="img-fluid" src="/plots/{{ plot_url or plot_path }}" alt="forecast">
+          <p>CSV: <a href="/plots/{{ csv_path }}">{{ csv_path }}</a></p>
+          {% if result_preview %}
+            <div class="mt-3">{{ result_preview|safe }}</div>
+          {% endif %}
+        {% else %}
+          <p class="text-muted">予測を実行するとここにグラフと結果が表示されます。</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <div id="spinner-overlay" class="spinner-overlay">
+    <div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading...</span></div>
+  </div>
+
+{% endblock %}

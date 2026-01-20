@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% block title %}Regression{% endblock %}
+{% block content %}
+  <h1>LightGBM による数値予測</h1>
+  <div class="row">
+    <div class="col-md-5">
+      <form method="post" class="mb-3">
+        <div class="mb-2">
+          <label class="form-label">データファイル</label>
+          <select name="datafile" class="form-select">
+            <option value="">（デフォルト: earthquake_data.csv）</option>
+            {% for f in uploads %}
+              <option value="{{ f }}" {% if selected==f %}selected{% endif %}>{{ f }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit">学習を実行</button>
+      </form>
+
+      <form method="post" action="/upload" enctype="multipart/form-data" class="mb-3">
+        <div class="mb-2">
+          <label class="form-label">新しいCSVをアップロード</label>
+          <input type="file" name="file" class="form-control" />
+        </div>
+        <button class="btn btn-success" type="submit">アップロード</button>
+      </form>
+
+      <div id="file-preview" class="preview-table"></div>
+    </div>
+
+    <div class="col-md-7">
+      {% if metrics %}
+        <h4>学習結果</h4>
+        <ul class="list-unstyled">
+          <li><strong>RMSE:</strong> {{ metrics.rmse }}</li>
+          <li><strong>R2:</strong> {{ metrics.r2 }}</li>
+          <li><strong>Train / Test:</strong> {{ metrics.n_train }} / {{ metrics.n_test }}</li>
+        </ul>
+        <h5>特徴量重要度</h5>
+        <img class="img-fluid" src="/plots/{{ plot_file }}" alt="importance">
+        <p class="mt-2">モデルファイル: <a href="/plots/{{ model_file }}">{{ model_file }}</a></p>
+      {% else %}
+        <p class="text-muted">学習を実行するとここに結果が表示されます。</p>
+      {% endif %}
+    </div>
+  </div>
+
+  <div id="spinner-overlay" class="spinner-overlay">
+    <div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading...</span></div>
+  </div>
+
+  {% if result_preview %}
+    <h5 class="mt-3">データプレビュー</h5>
+    <div>{{ result_preview|safe }}</div>
+  {% endif %}
+
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}Merge CSVs{% endblock %}
+{% block content %}
+  <h1>CSV 結合</h1>
+
+  <form id="merge-form" method="post" action="/merge">
+    <div class="mb-3">
+      <label class="form-label">結合するファイルを選択</label>
+      <div class="list-group">
+        {% for f in uploads %}
+          <label class="list-group-item">
+            <input type="checkbox" name="merge_files" value="{{ f }}" /> {{ f }}
+          </label>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="mb-3 form-check">
+      <input type="checkbox" class="form-check-input" id="opt-dedupe" name="dedupe" />
+      <label class="form-check-label" for="opt-dedupe">datetime列で重複を削除する（dedupe）</label>
+    </div>
+
+    <div class="mb-3 form-check">
+      <input type="checkbox" class="form-check-input" id="opt-replace" name="replace_base" />
+      <label class="form-check-label" for="opt-replace">結合結果をプロジェクトの `earthquake_data.csv` に上書き保存する</label>
+    </div>
+
+    <button id="merge-button" class="btn btn-primary" type="submit" disabled>結合実行</button>
+    <div id="merge-preview" class="mt-3"></div>
+  </form>
+
+  {% if merged_filename %}
+    <div class="alert alert-success mt-3" role="alert">
+      結合完了: <a href="/uploads/{{ merged_filename }}">{{ merged_filename }}</a>
+      {% if replaced %}<div>`earthquake_data.csv` を上書きしました。</div>{% endif %}
+    </div>
+  {% endif %}
+
+{% endblock %}
