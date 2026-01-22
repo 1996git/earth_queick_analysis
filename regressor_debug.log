@@ -1,0 +1,56 @@
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\1.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 907
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (907, 2), y shape: (907,)
+[DEBUG] RMSE: 0.5821, R2: -0.0859
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png

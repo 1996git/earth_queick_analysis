@@ -17,14 +17,73 @@ def run_clustering(out_dir: Path = Path('static/plots'), data_path: str = None):
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    # デバッグログファイル
+    debug_log = Path(__file__).parent.parent / 'clustering_debug.log'
+    
+    def log_debug(msg):
+        print(msg)
+        with open(debug_log, 'a', encoding='utf-8') as f:
+            f.write(msg + '\n')
+
+    log_debug(f"\n=== クラスタリング開始 (data_path={data_path}) ===")
+    
     df = load_earthquake_data(data_path)
+    log_debug(f"[DEBUG] load_earthquake_data 後のカラム: {df.columns.tolist()}")
+    log_debug(f"[DEBUG] データ行数: {len(df)}")
+    log_debug(f"[DEBUG] データ型: {df.dtypes.to_dict()}")
+    
     df = basic_preprocess(df)
+    log_debug(f"[DEBUG] basic_preprocess 後のカラム: {df.columns.tolist()}")
+
+    # カラム名の統一（日本語→英語）
+    if '深さ' in df.columns:
+        # '1 km' → 1, '11 km' → 11 に変換
+        df['depth'] = df['深さ'].str.replace(' km', '').str.replace('km', '').str.strip()
+        df['depth'] = pd.to_numeric(df['depth'], errors='coerce')
+        log_debug(f"[DEBUG] depth 変換完了: {df['depth'].dtype}, NaN数: {df['depth'].isna().sum()}, 有効数: {df['depth'].notna().sum()}")
+    else:
+        log_debug(f"[DEBUG] '深さ' カラムが見つかりません")
+        df['depth'] = pd.NA
+        
+    if '最大震度' in df.columns:
+        # '震度１' → 1, '震度５弱' → 5 などに変換
+        df['intensity'] = df['最大震度'].str.replace('深度', '').str.replace('震度', '').str.strip()
+        log_debug(f"[DEBUG] intensity 変換 step1（'深度'/'震度'削除後）: {df['intensity'].unique()[:10]}")
+        
+        # 全角数字を半角数字に変換
+        zenkaku_digits = '０１２３４５６７８９'
+        hankaku_digits = '0123456789'
+        trans_table = str.maketrans(zenkaku_digits, hankaku_digits)
+        df['intensity'] = df['intensity'].str.translate(trans_table)
+        log_debug(f"[DEBUG] intensity 変換 step2（全角→半角後）: {df['intensity'].unique()[:10]}")
+        
+        # '5弱' → '5', '6強' → '6' などに変換（修飾語を削除）
+        df['intensity'] = df['intensity'].str.replace('弱', '').str.replace('強', '').str.strip()
+        log_debug(f"[DEBUG] intensity 変換 step3（修飾語削除後）: {df['intensity'].unique()[:10]}")
+        
+        df['intensity'] = pd.to_numeric(df['intensity'], errors='coerce')
+        log_debug(f"[DEBUG] intensity 変換完了: {df['intensity'].dtype}, NaN数: {df['intensity'].isna().sum()}, 有効数: {df['intensity'].notna().sum()}")
+    else:
+        log_debug(f"[DEBUG] '最大震度' カラムが見つかりません")
+        df['intensity'] = pd.NA
+
+    if 'magnitude' in df.columns:
+        log_debug(f"[DEBUG] magnitude: 存在, dtype: {df['magnitude'].dtype}, NaN数: {df['magnitude'].isna().sum()}, 有効数: {df['magnitude'].notna().sum()}")
+    else:
+        log_debug(f"[DEBUG] magnitude: NOT FOUND")
+        df['magnitude'] = pd.NA
 
     # 数値特徴を選択
     features = df[['magnitude','depth','intensity']].copy()
+    log_debug(f"[DEBUG] 処理前: {len(df)} 行")
+    log_debug(f"[DEBUG] 各カラムのNaN数:")
+    log_debug(f"  - depth: {df['depth'].isna().sum()}")
+    log_debug(f"  - intensity: {df['intensity'].isna().sum()}")
+    log_debug(f"  - magnitude: {df['magnitude'].isna().sum()}")
     features = features.dropna()
+    log_debug(f"[DEBUG] NaN 削除後: {len(features)} 行")
     if features.shape[0] < 10:
-        raise ValueError('十分な数の数値データがありません。')
+        raise ValueError(f'十分な数の数値データがありません。(現在: {features.shape[0]} 行)')
 
     scaler = StandardScaler()
     X = scaler.fit_transform(features)

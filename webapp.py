@@ -190,7 +190,10 @@ def clustering():
                 preview_html = ''
             return render_template('clustering.html', scatter=scatter_fn.name, dendro=dendro_fn.name, uploads=files, selected=datafile, result_preview=preview_html)
         except Exception as e:
-            flash(f"クラスタリングに失敗しました: {e}")
+            import traceback
+            error_msg = f"クラスタリングに失敗しました: {str(e)}\n\n{traceback.format_exc()}"
+            print(error_msg)  # コンソールに出力
+            flash(error_msg)
             return redirect(url_for('clustering'))
 
     return render_template('clustering.html', uploads=files)
