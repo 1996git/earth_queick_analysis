@@ -54,3 +54,374 @@
 [DEBUG] RMSE: 1.1112, R2: 0.0317
 [DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
 [DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 690
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (690, 2), y shape: (690,)
+[DEBUG] RMSE: 1.1112, R2: 0.0317
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] RMSE: 0.8555, R2: -0.2146
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_regressor.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_feature_importance.png
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] target 'magnitude' の統計: mean=3.0021, std=0.7847, min=0.9000, max=8.8000
+[DEBUG] データ分割完了: train=755, test=189
+[DEBUG] モデル学習開始: n_estimators=200
+[DEBUG] y_test の統計: mean=3.0296, std=0.8464
+[DEBUG] y_pred の統計: mean=2.9856, std=0.3034
+[DEBUG] 評価指標 - RMSE: 0.9099, R2: -0.1617, MAE: 0.6452
+[DEBUG] 使用された決定木の数: 200
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_magnitude_n200_ts20.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_importance_magnitude_n200_ts20.png
+[DEBUG] 学習完了: {'rmse': 0.9098986085023266, 'r2': -0.16171425039487586, 'mae': 0.6451556023200244, 'n_train': 755, 'n_test': 189, 'target': 'magnitude', 'n_estimators': 200, 'test_size': 0.2, 'y_test_mean': 3.0296296296296292, 'y_pred_mean': 2.9855733674027194}
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] target 'magnitude' の統計: mean=3.0021, std=0.7847, min=0.9000, max=8.8000
+[DEBUG] データ分割完了: train=755, test=189
+[DEBUG] モデル学習開始: n_estimators=200
+[DEBUG] y_test の統計: mean=2.9598, std=0.8407
+[DEBUG] y_pred の統計: mean=3.0273, std=0.3266
+[DEBUG] 評価指標 - RMSE: 0.8746, R2: -0.0881, MAE: 0.6683
+[DEBUG] 使用された決定木の数: 200
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_magnitude_n200_ts20.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_importance_magnitude_n200_ts20.png
+[DEBUG] 学習完了: {'rmse': 0.874629214499394, 'r2': -0.08809915898903564, 'mae': 0.668263523919516, 'n_train': 755, 'n_test': 189, 'target': 'magnitude', 'n_estimators': 200, 'test_size': 0.2, 'y_test_mean': 2.95978835978836, 'y_pred_mean': 3.027317226087887}
+
+=== 回帰学習開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv, target=magnitude, n_estimators=200, test_size=0.2) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 期待カラム: ['latitude', 'longitude', 'depth', 'hour', 'day_of_week', 'region']
+[DEBUG] 実際のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] 不足カラム: ['latitude', 'longitude', 'depth', 'region']
+[DEBUG] 利用可能カラム: ['hour', 'day_of_week']
+[DEBUG] データ行数: 944
+[DEBUG] 最終特徴量カラム: ['hour', 'day_of_week']
+[DEBUG] X shape: (944, 2), y shape: (944,)
+[DEBUG] target 'magnitude' の統計: mean=3.0021, std=0.7847, min=0.9000, max=8.8000
+[DEBUG] データ分割完了: train=755, test=189
+[DEBUG] モデル学習開始: n_estimators=200
+[DEBUG] y_test の統計: mean=2.8820, std=0.6843
+[DEBUG] y_pred の統計: mean=3.0592, std=0.3526
+[DEBUG] 評価指標 - RMSE: 0.8061, R2: -0.3951, MAE: 0.6352
+[DEBUG] 使用された決定木の数: 200
+[DEBUG] モデル保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_magnitude_n200_ts20.joblib
+[DEBUG] プロット保存完了: C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\static\plots\lgbm_importance_magnitude_n200_ts20.png
+[DEBUG] 学習完了: {'rmse': 0.8061499095795686, 'r2': -0.39514430800390854, 'mae': 0.6352008128399982, 'n_train': 755, 'n_test': 189, 'target': 'magnitude', 'n_estimators': 200, 'test_size': 0.2, 'y_test_mean': 2.8820105820105817, 'y_pred_mean': 3.0592000193721463}

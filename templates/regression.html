@@ -14,6 +14,21 @@
             {% endfor %}
           </select>
         </div>
+        <div class="mb-2">
+          <label class="form-label">目的変数</label>
+          <select name="target" class="form-select">
+            <option value="magnitude" {% if target=='magnitude' %}selected{% endif %}>magnitude（マグニチュード）</option>
+            <option value="depth" {% if target=='depth' %}selected{% endif %}>depth（深さ）</option>
+          </select>
+        </div>
+        <div class="mb-2">
+          <label class="form-label">決定木の数（n_estimators）</label>
+          <input type="number" name="n_estimators" class="form-control" value="{{ n_estimators or 200 }}" min="10" max="1000" />
+        </div>
+        <div class="mb-2">
+          <label class="form-label">テストデータ割合（0.1～0.5）</label>
+          <input type="number" name="test_size" class="form-control" value="{{ test_size or 0.2 }}" min="0.1" max="0.5" step="0.05" />
+        </div>
         <button class="btn btn-primary" type="submit">学習を実行</button>
       </form>
 
@@ -32,9 +47,15 @@
       {% if metrics %}
         <h4>学習結果</h4>
         <ul class="list-unstyled">
-          <li><strong>RMSE:</strong> {{ metrics.rmse }}</li>
-          <li><strong>R2:</strong> {{ metrics.r2 }}</li>
+          <li><strong>目的変数:</strong> {{ metrics.target }}</li>
+          <li><strong>決定木の数:</strong> {{ metrics.n_estimators }}</li>
+          <li><strong>テストデータ割合:</strong> {{ metrics.test_size }}</li>
+          <li><strong>RMSE:</strong> {{ "%.4f"|format(metrics.rmse) }}</li>
+          <li><strong>R² スコア:</strong> {{ "%.4f"|format(metrics.r2) }}</li>
+          <li><strong>MAE:</strong> {{ "%.4f"|format(metrics.mae) }}</li>
           <li><strong>Train / Test:</strong> {{ metrics.n_train }} / {{ metrics.n_test }}</li>
+          <li><strong>実測値平均:</strong> {{ "%.4f"|format(metrics.y_test_mean) }}</li>
+          <li><strong>予測値平均:</strong> {{ "%.4f"|format(metrics.y_pred_mean) }}</li>
         </ul>
         <h5>特徴量重要度</h5>
         <img class="img-fluid" src="/plots/{{ plot_file }}" alt="importance">

@@ -57,12 +57,28 @@ def run_clustering(out_dir: Path = Path('static/plots'), data_path: str = None):
         df['intensity'] = df['intensity'].str.translate(trans_table)
         log_debug(f"[DEBUG] intensity 変換 step2（全角→半角後）: {df['intensity'].unique()[:10]}")
         
-        # '5弱' → '5', '6強' → '6' などに変換（修飾語を削除）
-        df['intensity'] = df['intensity'].str.replace('弱', '').str.replace('強', '').str.strip()
-        log_debug(f"[DEBUG] intensity 変換 step3（修飾語削除後）: {df['intensity'].unique()[:10]}")
-        
-        df['intensity'] = pd.to_numeric(df['intensity'], errors='coerce')
-        log_debug(f"[DEBUG] intensity 変換完了: {df['intensity'].dtype}, NaN数: {df['intensity'].isna().sum()}, 有効数: {df['intensity'].notna().sum()}")
+        def to_float_intensity(raw):
+            if pd.isna(raw):
+                return np.nan
+            s = str(raw)
+            is_weak = '弱' in s
+            is_strong = '強' in s
+            # 修飾語を外してベースの整数部だけを抽出
+            s = s.replace('弱', '').replace('強', '').strip()
+            try:
+                base = float(s)
+            except ValueError:
+                return np.nan
+            # 弱/強を ±0.5 で表現し、float 型で保持
+            if is_weak:
+                return base - 0.5
+            if is_strong:
+                return base + 0.5
+            return base
+
+        df['intensity'] = df['intensity'].apply(to_float_intensity)
+        log_debug(f"[DEBUG] intensity 変換完了: {df['intensity'].dtype}, サンプル: {df['intensity'].dropna().unique()[:10]}")
+        log_debug(f"[DEBUG] intensity NaN数: {df['intensity'].isna().sum()}, 有効数: {df['intensity'].notna().sum()}")
     else:
         log_debug(f"[DEBUG] '最大震度' カラムが見つかりません")
         df['intensity'] = pd.NA

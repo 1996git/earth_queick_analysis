@@ -205,6 +205,16 @@ def regression():
     if request.method == 'POST':
         datafile = request.form.get('datafile')
         data_path = str(UPLOAD_DIR / datafile) if datafile else None
+        
+        # フォームからパラメータを取得
+        target = request.form.get('target', 'magnitude')
+        try:
+            n_estimators = int(request.form.get('n_estimators', 200))
+            test_size = float(request.form.get('test_size', 0.2))
+        except ValueError:
+            flash("パラメータの値が不正です。")
+            return redirect(url_for('regression'))
+        
         try:
             from models import regressor as regressor_module
         except ImportError as e:
@@ -212,14 +222,34 @@ def regression():
             return redirect(url_for('regression'))
 
         try:
-            metrics, model_file, plot_file = regressor_module.train_regressor(out_dir=STATIC_PLOTS, data_path=data_path)
+            metrics, model_file, plot_file = regressor_module.train_regressor(
+                out_dir=STATIC_PLOTS, 
+                data_path=data_path,
+                target=target,
+                n_estimators=n_estimators,
+                test_size=test_size
+            )
             # プレビュー
             import pandas as pd
             try:
                 preview_html = pd.read_csv(data_path or (BASE_DIR / 'earthquake_data.csv'), nrows=10).to_html(classes='table table-sm table-striped', index=False)
             except Exception:
                 preview_html = ''
-            return render_template('regression.html', metrics=metrics, model_file=model_file.name, plot_file=plot_file.name, uploads=files, selected=datafile, result_preview=preview_html)
+            
+            # キャッシュ回避のためタイムスタンプを追加
+            import time
+            timestamp = int(time.time())
+            
+            return render_template('regression.html', 
+                                 metrics=metrics, 
+                                 model_file=model_file.name, 
+                                 plot_file=f"{plot_file.name}?t={timestamp}", 
+                                 uploads=files, 
+                                 selected=datafile, 
+                                 target=target,
+                                 n_estimators=n_estimators,
+                                 test_size=test_size,
+                                 result_preview=preview_html)
         except Exception as e:
             flash(f"学習に失敗しました: {e}")
             return redirect(url_for('regression'))

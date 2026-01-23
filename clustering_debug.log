@@ -111,3 +111,129 @@
   - intensity: 0
   - magnitude: 56
 [DEBUG] NaN 削除後: 944 行
+
+=== クラスタリング開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] データ行数: 1000
+[DEBUG] データ型: {'地震の発生日': dtype('O'), '地震の発生時刻': dtype('O'), '震央地名': dtype('O'), '緯度': dtype('O'), '経度': dtype('O'), '深さ': dtype('O'), 'Ｍ': dtype('O'), '最大震度': dtype('O'), 'datetime': dtype('<M8[ns]'), 'magnitude': dtype('float64')}
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] depth 変換完了: int64, NaN数: 0, 有効数: 1000
+[DEBUG] intensity 変換 step1（'深度'/'震度'削除後）: ['１' '３' '２' '４' '５弱']
+[DEBUG] intensity 変換 step2（全角→半角後）: ['1' '3' '2' '4' '5弱']
+[DEBUG] intensity 変換完了: float64, サンプル: [1.  3.  2.  4.  4.5]
+[DEBUG] intensity NaN数: 0, 有効数: 1000
+[DEBUG] magnitude: 存在, dtype: float64, NaN数: 56, 有効数: 944
+[DEBUG] 処理前: 1000 行
+[DEBUG] 各カラムのNaN数:
+  - depth: 0
+  - intensity: 0
+  - magnitude: 56
+[DEBUG] NaN 削除後: 944 行
+
+=== クラスタリング開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] データ行数: 1000
+[DEBUG] データ型: {'地震の発生日': dtype('O'), '地震の発生時刻': dtype('O'), '震央地名': dtype('O'), '緯度': dtype('O'), '経度': dtype('O'), '深さ': dtype('O'), 'Ｍ': dtype('O'), '最大震度': dtype('O'), 'datetime': dtype('<M8[ns]'), 'magnitude': dtype('float64')}
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] depth 変換完了: int64, NaN数: 0, 有効数: 1000
+[DEBUG] intensity 変換 step1（'深度'/'震度'削除後）: ['１' '３' '２' '４' '５弱']
+[DEBUG] intensity 変換 step2（全角→半角後）: ['1' '3' '2' '4' '5弱']
+[DEBUG] intensity 変換完了: float64, サンプル: [1.  3.  2.  4.  4.5]
+[DEBUG] intensity NaN数: 0, 有効数: 1000
+[DEBUG] magnitude: 存在, dtype: float64, NaN数: 56, 有効数: 944
+[DEBUG] 処理前: 1000 行
+[DEBUG] 各カラムのNaN数:
+  - depth: 0
+  - intensity: 0
+  - magnitude: 56
+[DEBUG] NaN 削除後: 944 行
+
+=== クラスタリング開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] データ行数: 1000
+[DEBUG] データ型: {'地震の発生日': dtype('O'), '地震の発生時刻': dtype('O'), '震央地名': dtype('O'), '緯度': dtype('O'), '経度': dtype('O'), '深さ': dtype('O'), 'Ｍ': dtype('O'), '最大震度': dtype('O'), 'datetime': dtype('<M8[ns]'), 'magnitude': dtype('float64')}
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] depth 変換完了: int64, NaN数: 0, 有効数: 1000
+[DEBUG] intensity 変換 step1（'深度'/'震度'削除後）: ['１' '３' '２' '４' '５弱']
+[DEBUG] intensity 変換 step2（全角→半角後）: ['1' '3' '2' '4' '5弱']
+[DEBUG] intensity 変換完了: float64, サンプル: [1.  3.  2.  4.  4.5]
+[DEBUG] intensity NaN数: 0, 有効数: 1000
+[DEBUG] magnitude: 存在, dtype: float64, NaN数: 56, 有効数: 944
+[DEBUG] 処理前: 1000 行
+[DEBUG] 各カラムのNaN数:
+  - depth: 0
+  - intensity: 0
+  - magnitude: 56
+[DEBUG] NaN 削除後: 944 行
+
+=== クラスタリング開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] データ行数: 1000
+[DEBUG] データ型: {'地震の発生日': dtype('O'), '地震の発生時刻': dtype('O'), '震央地名': dtype('O'), '緯度': dtype('O'), '経度': dtype('O'), '深さ': dtype('O'), 'Ｍ': dtype('O'), '最大震度': dtype('O'), 'datetime': dtype('<M8[ns]'), 'magnitude': dtype('float64')}
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] depth 変換完了: int64, NaN数: 0, 有効数: 1000
+[DEBUG] intensity 変換 step1（'深度'/'震度'削除後）: ['１' '３' '２' '４' '５弱']
+[DEBUG] intensity 変換 step2（全角→半角後）: ['1' '3' '2' '4' '5弱']
+[DEBUG] intensity 変換完了: float64, サンプル: [1.  3.  2.  4.  4.5]
+[DEBUG] intensity NaN数: 0, 有効数: 1000
+[DEBUG] magnitude: 存在, dtype: float64, NaN数: 56, 有効数: 944
+[DEBUG] 処理前: 1000 行
+[DEBUG] 各カラムのNaN数:
+  - depth: 0
+  - intensity: 0
+  - magnitude: 56
+[DEBUG] NaN 削除後: 944 行
+
+=== クラスタリング開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] データ行数: 1000
+[DEBUG] データ型: {'地震の発生日': dtype('O'), '地震の発生時刻': dtype('O'), '震央地名': dtype('O'), '緯度': dtype('O'), '経度': dtype('O'), '深さ': dtype('O'), 'Ｍ': dtype('O'), '最大震度': dtype('O'), 'datetime': dtype('<M8[ns]'), 'magnitude': dtype('float64')}
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] depth 変換完了: int64, NaN数: 0, 有効数: 1000
+[DEBUG] intensity 変換 step1（'深度'/'震度'削除後）: ['１' '３' '２' '４' '５弱']
+[DEBUG] intensity 変換 step2（全角→半角後）: ['1' '3' '2' '4' '5弱']
+[DEBUG] intensity 変換完了: float64, サンプル: [1.  3.  2.  4.  4.5]
+[DEBUG] intensity NaN数: 0, 有効数: 1000
+[DEBUG] magnitude: 存在, dtype: float64, NaN数: 56, 有効数: 944
+[DEBUG] 処理前: 1000 行
+[DEBUG] 各カラムのNaN数:
+  - depth: 0
+  - intensity: 0
+  - magnitude: 56
+[DEBUG] NaN 削除後: 944 行
+
+=== クラスタリング開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\3.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] データ行数: 692
+[DEBUG] データ型: {'地震の発生日': dtype('O'), '地震の発生時刻': dtype('O'), '震央地名': dtype('O'), '緯度': dtype('O'), '経度': dtype('O'), '深さ': dtype('O'), 'Ｍ': dtype('O'), '最大震度': dtype('O'), 'datetime': dtype('<M8[ns]'), 'magnitude': dtype('float64')}
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] depth 変換完了: int64, NaN数: 0, 有効数: 692
+[DEBUG] intensity 変換 step1（'深度'/'震度'削除後）: ['１' '２' '３' '４' '５弱' '５強' '６強']
+[DEBUG] intensity 変換 step2（全角→半角後）: ['1' '2' '3' '4' '5弱' '5強' '6強']
+[DEBUG] intensity 変換完了: float64, サンプル: [1.  2.  3.  4.  4.5 5.5 6.5]
+[DEBUG] intensity NaN数: 0, 有効数: 692
+[DEBUG] magnitude: 存在, dtype: float64, NaN数: 2, 有効数: 690
+[DEBUG] 処理前: 692 行
+[DEBUG] 各カラムのNaN数:
+  - depth: 0
+  - intensity: 0
+  - magnitude: 2
+[DEBUG] NaN 削除後: 690 行
+
+=== クラスタリング開始 (data_path=C:\Users\snowy\OneDrive\Documents\earth queick\ml_system\uploads\2.csv) ===
+[DEBUG] load_earthquake_data 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude']
+[DEBUG] データ行数: 1000
+[DEBUG] データ型: {'地震の発生日': dtype('O'), '地震の発生時刻': dtype('O'), '震央地名': dtype('O'), '緯度': dtype('O'), '経度': dtype('O'), '深さ': dtype('O'), 'Ｍ': dtype('O'), '最大震度': dtype('O'), 'datetime': dtype('<M8[ns]'), 'magnitude': dtype('float64')}
+[DEBUG] basic_preprocess 後のカラム: ['地震の発生日', '地震の発生時刻', '震央地名', '緯度', '経度', '深さ', 'Ｍ', '最大震度', 'datetime', 'magnitude', 'hour', 'day_of_week']
+[DEBUG] depth 変換完了: int64, NaN数: 0, 有効数: 1000
+[DEBUG] intensity 変換 step1（'深度'/'震度'削除後）: ['１' '３' '２' '４' '５弱']
+[DEBUG] intensity 変換 step2（全角→半角後）: ['1' '3' '2' '4' '5弱']
+[DEBUG] intensity 変換完了: float64, サンプル: [1.  3.  2.  4.  4.5]
+[DEBUG] intensity NaN数: 0, 有効数: 1000
+[DEBUG] magnitude: 存在, dtype: float64, NaN数: 56, 有効数: 944
+[DEBUG] 処理前: 1000 行
+[DEBUG] 各カラムのNaN数:
+  - depth: 0
+  - intensity: 0
+  - magnitude: 56
+[DEBUG] NaN 削除後: 944 行
